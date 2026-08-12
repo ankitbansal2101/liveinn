@@ -1,0 +1,205 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: var(--font-syne), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+
+  /* Co-living / managed PG palette — cool, urban, energetic */
+  --color-ink: #0b1220;
+  --color-ink-soft: #121a2b;
+  --color-stone: #1e293b;
+  --color-cream: #f6f7f9;
+  --color-parchment: #eef1f5;
+  --color-sand: #d5dbe6;
+  --color-bronze: #0f766e;
+  --color-bronze-light: #2dd4bf;
+  --color-muted: #64748b;
+  --color-fog: #94a3b8;
+
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+body {
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-bronze);
+  color: white;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-bronze);
+  outline-offset: 3px;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.section-pad {
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .section-pad {
+    padding-inline: 2.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .section-pad {
+    padding-inline: 4rem;
+  }
+}
+
+.container-wide {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+}
+
+.eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--color-bronze);
+}
+
+.headline {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 0.98;
+}
+
+.clip-reveal {
+  overflow: hidden;
+}
+
+.hotspot {
+  position: relative;
+  display: flex;
+  height: 32px;
+  width: 32px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: rgba(15, 118, 110, 0.95);
+  cursor: pointer;
+}
+
+.hotspot-label {
+  position: absolute;
+  left: 40px;
+  display: none;
+  white-space: nowrap;
+  border-radius: 999px;
+  background: rgba(11, 18, 32, 0.92);
+  padding: 4px 12px;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f6f7f9;
+}
+
+.hotspot:hover .hotspot-label,
+.hotspot:focus .hotspot-label {
+  display: block;
+}
+
+.tour-viewer canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+@keyframes hotspotPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(45, 212, 191, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(45, 212, 191, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(45, 212, 191, 0);
+  }
+}
+
+.hotspot-pulse {
+  animation: hotspotPulse 2s ease-out infinite;
+}
+
+@keyframes waPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+.wa-pulse {
+  animation: waPulse 2.6s ease-out infinite;
+}
+
+/* Keep Chatbase bubble in the corner; WhatsApp sits above it */
+#chatbase-bubble-button {
+  bottom: 1.25rem !important;
+  right: 1.25rem !important;
+}
+
+@media (min-width: 768px) {
+  #chatbase-bubble-button {
+    right: 1.5rem !important;
+  }
+}
+
+#chatbase-bubble-window {
+  bottom: 5.5rem !important;
+  right: 1.25rem !important;
+}
+
+@media (min-width: 768px) {
+  #chatbase-bubble-window {
+    right: 1.5rem !important;
+  }
+}
+
+.tour-viewer {
+  touch-action: none;
+  user-select: none;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.faq-item[open] .faq-chevron {
+  transform: rotate(45deg);
+}
+
+.faq-item[open] .faq-panel {
+  grid-template-rows: 1fr;
+}

@@ -1,0 +1,39 @@
+# dependencies
+node_modules
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# next / build
+.next
+out
+build
+dist
+*.tsbuildinfo
+next-env.d.ts
+
+# local tooling / caches
+.npm-cache
+.tmp
+.home
+.vercel
+.turbo
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env
+.env
+.env*.local
+
+# os / ide
+.DS_Store
+.idea
+.vscode
+*.swp
+*.pem

@@ -1,0 +1,24 @@
+# Liveinn Apartments — llms.txt
+# https://liveinn.co.in/llms.txt
+# Standard: https://llmstxt.org
+# Last updated: 2026-04-20
+
+> Liveinn Apartments is a professionally managed, zero-brokerage paying guest (PG) accommodation in Powai and Andheri East, Mumbai, India. It serves working male professionals and corporate executives at companies including L&T, TCS, Accenture, Nomura, Cognizant, KPMG, Deloitte, Capgemini and J.P. Morgan. The property is located at 312, Solaris 2, Saki Vihar Road, Powai, Andheri East, Mumbai 400072 — 5 minutes walk from L&T Gate 7, 8 minutes from SEEPZ Gate 3, and 6 minutes from Saki Naka Metro Station (Aqua Line).
+
+## Key facts
+
+- Business type: Corporate paying guest (PG) accommodation, male-only
+- Location: 312, Solaris 2, Saki Vihar Road, Powai, Andheri East, Mumbai 400072, Maharashtra, India
+- Phone / WhatsApp: +91 97026 27747
+- Email: contact@liveinn.co.in
+- Founded: 2019
+- Rating: 4.7/5 from 187+ Google reviews
+- Residents housed: 500+ working professionals
+- Brokerage: Zero brokerage — no agent fees
+- Security deposit: 2 months rent, fully refundable
+- Room types: Single sharing (AC) from ₹18,000/month; Double sharing (AC) from ₹13,000/month; Triple sharing (Non-AC) from ₹10,000/month
+- Amenities: High-speed WiFi, daily housekeeping, 24/7 CCTV + biometric entry, power backup, RO drinking water, laundry, optional meals
+- Minimum stay: 1 month
+- Notice period: 30 days written notice
+
+Sitemap: https://liveinn.co.in/sitemap.xml
